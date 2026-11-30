@@ -104,13 +104,25 @@ void DavItemCreateJobTest::createItem()
     QCOMPARE(job->item().etag(), u"refreshed-etag"_s);
 }
 
+void DavItemCreateJobTest::createItemWithDifferentEncoding_data()
+{
+    QTest::addColumn<QByteArray>("location");
+    QTest::addColumn<QString>("expectedUrl");
+
+    QTest::newRow("same-name") << QByteArray("/user%40example.com/item.ics") << u"/user@example.com/item.ics"_s;
+    QTest::newRow("renamed") << QByteArray("/user%40example.com/renamed.ics") << u"/user@example.com/renamed.ics"_s;
+}
+
 void DavItemCreateJobTest::createItemWithDifferentEncoding()
 {
-    // The request has "@" and the Location "%40": same collection, no warning
-    const QByteArray renamed = "/user%40example.com/renamed.ics";
+    // The request has "@" and the Location "%40": the item URL keeps the encoding of the request,
+    // which callers built from the hrefs of the server
+    QFETCH(QByteArray, location);
+    QFETCH(QString, expectedUrl);
+
     FakeServer fakeServer;
-    fakeServer.addScenario(putScenario("/user@example.com/item.ics", {"S: HTTP/1.0 201 Created", "S: Location: " + renamed}));
-    fakeServer.addScenario(getScenario(renamed));
+    fakeServer.addScenario(putScenario("/user@example.com/item.ics", {"S: HTTP/1.0 201 Created", "S: Location: " + location}));
+    fakeServer.addScenario(getScenario(expectedUrl.toLatin1()));
     fakeServer.startAndWait();
 
     QUrl url(u"http://localhost/user@example.com/item.ics"_s);
@@ -123,7 +135,7 @@ void DavItemCreateJobTest::createItemWithDifferentEncoding()
 
     QVERIFY(fakeServer.isAllScenarioDone());
     QCOMPARE(job->error(), 0);
-    QCOMPARE(job->item().url().url().path(), u"/user@example.com/renamed.ics"_s);
+    QCOMPARE(job->item().url().url().toDisplayString(QUrl::RemoveScheme | QUrl::RemoveAuthority), expectedUrl);
 }
 
 QTEST_MAIN(DavItemCreateJobTest)

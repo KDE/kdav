@@ -64,8 +64,17 @@ Q_REQUIRED_RESULT Privileges parsePrivilege(const QDomElement &element);
 
 /*!
  * \internal
+ * Returns true if @p url1 and @p url2 are on the same server and in the same folder,
+ * even if their paths are percent-encoded differently.
+ */
+[[nodiscard]] bool isInSameFolder(const QUrl &url1, const QUrl &url2);
+
+/*!
+ * \internal
  * Returns the URL given by the Location header of @p reply, resolved against the request URL,
  * or the request URL if there is no Location header.
+ * When the Location is in the same folder as the request URL, the result keeps the encoding of the request URL's folder;
+ * the file name comes from the Location.
  */
 [[nodiscard]] QUrl locationUrl(const QNetworkReply *reply);
 }

@@ -15,6 +15,7 @@ private Q_SLOTS:
     void createCalDavCollection();
     void createCardDavCollection();
     void createCollectionWithLocation();
+    void createCollectionWithDifferentEncoding();
 
     // Error cases
     void createCollectionError();

@@ -125,13 +125,8 @@ void DavItemCreateJobPrivate::davJobFinished(QNetworkReply *reply)
         return;
     }
 
-    // A server not living at the root can get its Location wrong.
-    // Compare decoded paths, the server may percent-encode differently (e.g. "%40" for "@")
-    const auto collectionPath = [](const QUrl &itemUrl) {
-        return itemUrl.adjusted(QUrl::RemoveFilename).path(QUrl::FullyDecoded);
-    };
-    if (!url.matches(reply->url(), QUrl::RemovePath | QUrl::RemoveUserInfo | QUrl::RemoveQuery | QUrl::RemoveFragment)
-        || collectionPath(url) != collectionPath(reply->url())) {
+    // A server not living at the root can get its Location wrong
+    if (!Utils::isInSameFolder(url, reply->url())) {
         qCWarning(KDAV_LOG) << "Item" << reply->url().toDisplayString(QUrl::RemoveUserInfo) << "was stored outside its collection, as"
                             << url.toDisplayString(QUrl::RemoveUserInfo);
     }
