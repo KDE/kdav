@@ -74,4 +74,3 @@ QDateTime DavPushRegistration::expiration() const
     return d->mExpiration;
 }
 
-#include "moc_davpushregistration.cpp"
