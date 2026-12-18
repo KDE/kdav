@@ -32,7 +32,7 @@ DavManager::DavManager()
     mNam->enableStrictTransportSecurityStore(true, QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + u"/hsts/"_s);
     mNam->setStrictTransportSecurityEnabled(true);
 
-    QObject::connect(mNam.get(), &QNetworkAccessManager::authenticationRequired, [](QNetworkReply *reply, QAuthenticator *auth) {
+    QObject::connect(mNam.get(), &QNetworkAccessManager::authenticationRequired, mNam.get(), [](QNetworkReply *reply, QAuthenticator *auth) {
         const QUrl url = reply->request().url();
         if (!url.userName().isEmpty()) {
             auth->setUser(url.userName());
@@ -40,7 +40,7 @@ DavManager::DavManager()
         }
     });
 
-    QObject::connect(mNam.get(), &QNetworkAccessManager::sslErrors, [this](QNetworkReply *reply, const QList<QSslError> &sslErrors) {
+    QObject::connect(mNam.get(), &QNetworkAccessManager::sslErrors, mNam.get(), [this](QNetworkReply *reply, const QList<QSslError> &sslErrors) {
         if (!mSslUiProxy) {
             return;
         }
