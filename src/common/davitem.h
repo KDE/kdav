@@ -78,7 +78,7 @@ public:
     /*!
      * Returns the URL that identifies the item.
      */
-    Q_REQUIRED_RESULT DavUrl url() const;
+    [[nodiscard]] DavUrl url() const;
 
     /*!
      * Sets the content \a type of the item.
@@ -88,7 +88,7 @@ public:
     /*!
      * Returns the content type of the item.
      */
-    Q_REQUIRED_RESULT QString contentType() const;
+    [[nodiscard]] QString contentType() const;
 
     /*!
      * Sets the raw content \a data of the item.
@@ -98,7 +98,7 @@ public:
     /*!
      * Returns the raw content data of the item.
      */
-    Q_REQUIRED_RESULT QByteArray data() const;
+    [[nodiscard]] QByteArray data() const;
 
     /*!
      * Sets the \a etag of the item.
@@ -110,7 +110,7 @@ public:
      * Returns the ETag of the item.
      * \sa https://tools.ietf.org/html/rfc4918#section-8.6
      */
-    Q_REQUIRED_RESULT QString etag() const;
+    [[nodiscard]] QString etag() const;
 
 private:
     QSharedDataPointer<DavItemPrivate> d;

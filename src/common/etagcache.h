@@ -51,12 +51,12 @@ public:
     /*!
      * Checks if the given item is in the cache
      */
-    Q_REQUIRED_RESULT bool contains(const QString &remoteId) const;
+    [[nodiscard]] bool contains(const QString &remoteId) const;
 
     /*!
      * Check if the known ETag for the remote ID is equal to \a refEtag.
      */
-    Q_REQUIRED_RESULT bool etagChanged(const QString &remoteId, const QString &refEtag) const;
+    [[nodiscard]] bool etagChanged(const QString &remoteId, const QString &refEtag) const;
 
     /*!
      * Mark an item as changed in the backend.
@@ -67,7 +67,7 @@ public:
      * Returns true if the remote ID is marked as changed (is contained in the
      * return of changedRemoteIds)
      */
-    Q_REQUIRED_RESULT bool isOutOfDate(const QString &remoteId) const;
+    [[nodiscard]] bool isOutOfDate(const QString &remoteId) const;
 
     /*!
      * Removes the entry for item with remote ID \a remoteId.
@@ -77,13 +77,13 @@ public:
     /*!
      * Returns the list of all items URLs.
      */
-    Q_REQUIRED_RESULT QStringList urls() const;
+    [[nodiscard]] QStringList urls() const;
 
     /*!
      * Returns the list of remote ids of items that have been changed
      * in the backend.
      */
-    Q_REQUIRED_RESULT QStringList changedRemoteIds() const;
+    [[nodiscard]] QStringList changedRemoteIds() const;
 
 protected:
     /*!

@@ -59,22 +59,22 @@ public:
     /*!
      * Returns the modified item including the updated ETag information.
      */
-    Q_REQUIRED_RESULT DavItem item() const;
+    [[nodiscard]] DavItem item() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT QUrl itemUrl() const;
+    [[nodiscard]] QUrl itemUrl() const;
 
     /*!
      * Returns the item that triggered the conflict, if any.
      */
-    Q_REQUIRED_RESULT DavItem freshItem() const;
+    [[nodiscard]] DavItem freshItem() const;
 
     /*!
      * Returns the response code we got when fetching the fresh item.
      */
-    Q_REQUIRED_RESULT int freshResponseCode() const;
+    [[nodiscard]] int freshResponseCode() const;
 
 private:
     Q_DECLARE_PRIVATE(DavItemModifyJob)

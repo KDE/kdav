@@ -92,32 +92,32 @@ public:
     /*!
      *
      */
-    Q_REQUIRED_RESULT ErrorNumber errorNumber() const;
+    [[nodiscard]] ErrorNumber errorNumber() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT int responseCode() const;
+    [[nodiscard]] int responseCode() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT QString internalErrorText() const;
+    [[nodiscard]] QString internalErrorText() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT int jobErrorCode() const;
+    [[nodiscard]] int jobErrorCode() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT QString translatedJobError() const;
+    [[nodiscard]] QString translatedJobError() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT QString errorText() const;
+    [[nodiscard]] QString errorText() const;
 
 private:
     QSharedDataPointer<ErrorPrivate> d;

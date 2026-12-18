@@ -53,12 +53,12 @@ public:
     /*!
      * Returns the list of fetched items
      */
-    Q_REQUIRED_RESULT DavItem::List items() const;
+    [[nodiscard]] DavItem::List items() const;
 
     /*!
      * Return the item found at \a url
      */
-    Q_REQUIRED_RESULT DavItem item(const QString &url) const;
+    [[nodiscard]] DavItem item(const QString &url) const;
 
 private:
     Q_DECLARE_PRIVATE(DavItemsFetchJob)

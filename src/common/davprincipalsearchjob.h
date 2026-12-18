@@ -94,12 +94,12 @@ public:
     /*!
      * Return the DavUrl used by this job
      */
-    Q_REQUIRED_RESULT DavUrl davUrl() const;
+    [[nodiscard]] DavUrl davUrl() const;
 
     /*!
      * Get the job results.
      */
-    Q_REQUIRED_RESULT QList<Result> results() const;
+    [[nodiscard]] QList<Result> results() const;
 
 private:
     Q_DECLARE_PRIVATE(DavPrincipalSearchJob)

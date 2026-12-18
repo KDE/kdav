@@ -58,12 +58,12 @@ public:
      * Returns the created DAV collection including the correct identifier URL
      * and current ETag information.
      */
-    Q_REQUIRED_RESULT DavCollection collection() const;
+    [[nodiscard]] DavCollection collection() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT QUrl collectionUrl() const;
+    [[nodiscard]] QUrl collectionUrl() const;
 
 private:
     Q_DECLARE_PRIVATE(DavCollectionCreateJob)

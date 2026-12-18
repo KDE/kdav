@@ -71,18 +71,18 @@ public:
     /*!
      * Returns the list of items seen including identifier URL and ETag information.
      */
-    Q_REQUIRED_RESULT DavItem::List items() const;
+    [[nodiscard]] DavItem::List items() const;
 
     /*!
      * Returns the list of items that were changed on the server.
      */
-    Q_REQUIRED_RESULT DavItem::List changedItems() const;
+    [[nodiscard]] DavItem::List changedItems() const;
 
     /*!
      * Returns the list of items URLs that were not seen in the backend.
      * As this is based on the ETag cache this may contain dependent items.
      */
-    Q_REQUIRED_RESULT QStringList deletedItems() const;
+    [[nodiscard]] QStringList deletedItems() const;
 
 private:
     Q_DECLARE_PRIVATE(DavItemsListJob)

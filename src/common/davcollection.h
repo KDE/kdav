@@ -101,7 +101,7 @@ public:
      * if no CTag was found.
      * \sa https://github.com/apple/ccs-calendarserver/blob/master/doc/Extensions/caldav-ctag.txt
      */
-    Q_REQUIRED_RESULT QString CTag() const;
+    [[nodiscard]] QString CTag() const;
 
     /*!
      * Sets the \a url that identifies the collection.
@@ -111,7 +111,7 @@ public:
     /*!
      * Returns the URL that identifies the collection.
      */
-    Q_REQUIRED_RESULT DavUrl url() const;
+    [[nodiscard]] DavUrl url() const;
 
     /*!
      * Sets the display \a name of the collection.
@@ -121,7 +121,7 @@ public:
     /*!
      * Returns the display name of the collection.
      */
-    Q_REQUIRED_RESULT QString displayName() const;
+    [[nodiscard]] QString displayName() const;
 
     /*!
      * Sets the color for this collection
@@ -132,7 +132,7 @@ public:
      * Return the color of the collection, or an empty string if
      * none was provided by the backend.
      */
-    Q_REQUIRED_RESULT QColor color() const;
+    [[nodiscard]] QColor color() const;
 
     /*!
      * Sets the possible content \a types of the collection.
@@ -142,7 +142,7 @@ public:
     /*!
      * Returns the possible content types of the collection.
      */
-    Q_REQUIRED_RESULT ContentTypes contentTypes() const;
+    [[nodiscard]] ContentTypes contentTypes() const;
 
     /*!
      * Sets the privileges on this collection.
@@ -152,7 +152,7 @@ public:
     /*!
      * Returns the privileges on this collection.
      */
-    Q_REQUIRED_RESULT Privileges privileges() const;
+    [[nodiscard]] Privileges privileges() const;
 
     /*!
      * Sets the timezone on this calendar collection.

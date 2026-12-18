@@ -46,7 +46,7 @@ public:
     /*!
      * Returns the fetched item including current ETag information.
      */
-    Q_REQUIRED_RESULT DavItem item() const;
+    [[nodiscard]] DavItem item() const;
 
 private:
     Q_DECLARE_PRIVATE(DavItemFetchJob)

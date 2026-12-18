@@ -56,7 +56,7 @@ public:
     /*!
      * Returns the list of fetched DAV collections.
      */
-    Q_REQUIRED_RESULT DavCollection::List collections() const;
+    [[nodiscard]] DavCollection::List collections() const;
 
 Q_SIGNALS:
     /*!

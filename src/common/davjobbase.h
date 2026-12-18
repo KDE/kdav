@@ -40,7 +40,7 @@ public:
      * be meaningless unless error() is non-zero. In that case this means
      * that the latest error was not at the HTTP level.
      */
-    Q_REQUIRED_RESULT int latestResponseCode() const;
+    [[nodiscard]] int latestResponseCode() const;
 
     /*!
      * Check if the job can be retried later.
@@ -62,17 +62,17 @@ public:
      * \li 511
      * \endlist
      */
-    Q_REQUIRED_RESULT bool canRetryLater() const;
+    [[nodiscard]] bool canRetryLater() const;
 
     /*!
      * Check if the job failed because of a conflict
      */
-    Q_REQUIRED_RESULT bool hasConflict() const;
+    [[nodiscard]] bool hasConflict() const;
 
     /*!
      * Returns a instance of the KDAV:Error to be able to translate the error
      */
-    Q_REQUIRED_RESULT Error davError() const;
+    [[nodiscard]] Error davError() const;
 
 protected:
     Q_DECL_HIDDEN explicit DavJobBase(DavJobBasePrivate *dd, QObject *parent = nullptr);

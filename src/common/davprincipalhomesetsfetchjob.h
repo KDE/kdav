@@ -47,7 +47,7 @@ public:
     /*!
      * Returns the found home sets.
      */
-    Q_REQUIRED_RESULT QStringList homeSets() const;
+    [[nodiscard]] QStringList homeSets() const;
 
 private:
     Q_DECLARE_PRIVATE(DavPrincipalHomeSetsFetchJob)

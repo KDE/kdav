@@ -49,12 +49,12 @@ public:
     /*!
      * Returns the list of fetched DAV collections. Empty if the job failed.
      */
-    Q_REQUIRED_RESULT DavCollection::List collections() const;
+    [[nodiscard]] DavCollection::List collections() const;
 
     /*!
      * Return the DavUrl used by this job
      */
-    Q_REQUIRED_RESULT DavUrl davUrl() const;
+    [[nodiscard]] DavUrl davUrl() const;
 
 Q_SIGNALS:
     /*!

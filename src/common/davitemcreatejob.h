@@ -60,12 +60,12 @@ public:
      * Returns the created DAV item including the correct identifier URL
      * and current ETag information.
      */
-    Q_REQUIRED_RESULT DavItem item() const;
+    [[nodiscard]] DavItem item() const;
 
     /*!
      *
      */
-    Q_REQUIRED_RESULT QUrl itemUrl() const;
+    [[nodiscard]] QUrl itemUrl() const;
 
 private:
     Q_DECLARE_PRIVATE(DavItemCreateJob)

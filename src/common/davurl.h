@@ -60,12 +60,12 @@ public:
     /*!
      * Returns the URL that identifies the DAV object.
      */
-    Q_REQUIRED_RESULT QUrl url() const;
+    [[nodiscard]] QUrl url() const;
 
     /*!
      * Returns the URL in a user-friendly way without login information.
      */
-    Q_REQUIRED_RESULT QString toDisplayString() const;
+    [[nodiscard]] QString toDisplayString() const;
 
     /*!
      * Sets the DAV \a protocol dialect that is used to retrieve the DAV object.
@@ -75,7 +75,7 @@ public:
     /*!
      * Returns the DAV protocol dialect that is used to retrieve the DAV object.
      */
-    Q_REQUIRED_RESULT Protocol protocol() const;
+    [[nodiscard]] Protocol protocol() const;
 
 private:
     QSharedDataPointer<DavUrlPrivate> d;
