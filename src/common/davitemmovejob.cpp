@@ -8,9 +8,10 @@
 #include "davjobbase_p.h"
 
 #include "daverror.h"
-#include "davitemfetchjob.h"
+#include "davitem.h"
 #include "davmanager_p.h"
 #include "davpushdontnotify.h"
+#include "davurl.h"
 
 #include <QNetworkReply>
 #include <QNetworkRequest>

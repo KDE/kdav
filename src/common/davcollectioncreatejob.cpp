@@ -11,11 +11,9 @@
 #include "davmanager_p.h"
 #include "davpushdontnotify.h"
 
-#include <QColor>
 #include <QNetworkReply>
+#include <QNetworkRequest>
 #include <QXmlStreamWriter>
-#include <qnetworkreply.h>
-#include <qnetworkrequest.h>
 
 using namespace KDAV;
 using namespace Qt::StringLiterals;

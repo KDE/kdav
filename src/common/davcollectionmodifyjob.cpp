@@ -12,6 +12,8 @@
 #include "davpushdontnotify.h"
 #include "utils_p.h"
 
+#include <QDomDocument>
+#include <QHttpHeaders>
 #include <QNetworkReply>
 #include <QNetworkRequest>
 

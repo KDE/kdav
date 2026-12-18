@@ -9,10 +9,10 @@
 
 #include "enums.h"
 
+#include <QHttpHeaders>
 #include <QString>
 
 #include <memory>
-#include <qhttpheaders.h>
 
 class QNetworkAccessManager;
 class QNetworkReply;

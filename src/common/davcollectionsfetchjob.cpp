@@ -11,12 +11,11 @@
 #include "davmanager_p.h"
 #include "davprincipalhomesetsfetchjob.h"
 #include "davprotocolbase_p.h"
+#include "davpushsupport.h"
 #include "utils_p.h"
 
 #include "libkdav_debug.h"
-#include <KDAV/DavPushSupport>
 
-#include <QBuffer>
 #include <QColor>
 #include <QNetworkReply>
 #include <QNetworkRequest>

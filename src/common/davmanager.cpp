@@ -20,7 +20,6 @@
 #include <QNetworkRequest>
 #include <QStandardPaths>
 #include <QUrl>
-#include <qnetworkreply.h>
 
 using namespace KDAV;
 using namespace Qt::StringLiterals;

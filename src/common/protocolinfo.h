@@ -10,6 +10,8 @@
 #include "enums.h"
 #include "kdav_export.h"
 
+#include <QString>
+
 namespace KDAV
 {
 /*!

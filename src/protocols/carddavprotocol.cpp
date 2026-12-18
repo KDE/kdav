@@ -8,7 +8,6 @@
 #include "common/davcollection.h"
 #include "libkdav_debug.h"
 
-#include <QColor>
 #include <QDomDocument>
 #include <QStringList>
 #include <QUrl>

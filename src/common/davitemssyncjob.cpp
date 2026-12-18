@@ -18,6 +18,8 @@
 #include <QXmlStreamWriter>
 #include <klocalizedstring.h>
 
+#include <optional>
+
 using namespace KDAV;
 using namespace Qt::Literals;
 

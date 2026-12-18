@@ -9,7 +9,9 @@
 
 #include "kdav_export.h"
 
+#include <QByteArray>
 #include <QSharedDataPointer>
+#include <QString>
 
 class DavPushSupportPrivate;
 

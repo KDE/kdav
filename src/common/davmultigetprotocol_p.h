@@ -7,8 +7,6 @@
 #ifndef KDAV_DAVMULTIGETPROTOCOL_H
 #define KDAV_DAVMULTIGETPROTOCOL_H
 
-#include "kdav_export.h"
-
 #include "davprotocolbase_p.h"
 
 class QXmlStreamWriter;

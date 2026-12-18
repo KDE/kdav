@@ -6,6 +6,8 @@
 
 #include "davpushsupport.h"
 
+#include <tuple>
+
 using namespace KDAV;
 
 class DavPushSupportPrivate : public QSharedData

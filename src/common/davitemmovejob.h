@@ -11,6 +11,8 @@
 
 #include "davjobbase.h"
 
+class QUrl;
+
 namespace KDAV
 {
 class DavItem;

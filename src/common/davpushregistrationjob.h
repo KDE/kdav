@@ -8,6 +8,9 @@
 
 #include "davjobbase.h"
 
+class QDateTime;
+class QUrl;
+
 namespace KDAV
 {
 class DavUrl;

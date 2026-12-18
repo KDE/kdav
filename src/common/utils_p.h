@@ -12,6 +12,8 @@
 #include <QDomElement>
 #include <QUrl>
 
+#include <optional>
+
 class QNetworkReply;
 
 namespace KDAV

@@ -6,6 +6,7 @@
 
 #include "davurl.h"
 
+#include <QDataStream>
 
 using namespace KDAV;
 

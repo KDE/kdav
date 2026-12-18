@@ -10,6 +10,7 @@
 #include "kdav_export.h"
 
 #include <QSharedDataPointer>
+#include <QStringList>
 
 class DavPushDontNotifyPrivate;
 

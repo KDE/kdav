@@ -8,6 +8,8 @@
 
 #include "davjobbase.h"
 
+class QUrl;
+
 namespace KDAV
 {
 class DavUrl;

@@ -6,8 +6,6 @@
 
 #include "davpushdontnotify.h"
 
-#include <QList>
-
 using namespace KDAV;
 using namespace Qt::Literals;
 
