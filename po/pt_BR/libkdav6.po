@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libkdav\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-21 00:47+0000\n"
+"POT-Creation-Date: 2026-12-18 12:09+0000\n"
 "PO-Revision-Date: 2026-09-24 10:22-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -191,14 +191,14 @@ msgstr ""
 msgid "The server returned a malformed response payload."
 msgstr "O servidor retornou um payload de resposta malformado."
 
-#: common/davitemssyncjob.cpp:211
+#: common/davitemssyncjob.cpp:213
 #, kde-format
 msgid "Invalid server response payload, response item missing HREF element"
 msgstr ""
 "Payload de resposta do servidor inválido; item da resposta sem o elemento "
 "HREF"
 
-#: common/davitemssyncjob.cpp:235
+#: common/davitemssyncjob.cpp:237
 #, kde-format
 msgid "Invalid server response payload, response item missing PROPSTAT element"
 msgstr ""

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-21 00:47+0000\n"
+"POT-Creation-Date: 2026-12-18 12:09+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -178,12 +178,12 @@ msgstr "请求出错。服务器上的项目未创建。"
 msgid "The server returned a malformed response payload."
 msgstr "服务器返回了一个格式错误的响应载荷。"
 
-#: common/davitemssyncjob.cpp:211
+#: common/davitemssyncjob.cpp:213
 #, kde-format
 msgid "Invalid server response payload, response item missing HREF element"
 msgstr "无效的服务器响应载荷，响应项目缺少 HREF 元素"
 
-#: common/davitemssyncjob.cpp:235
+#: common/davitemssyncjob.cpp:237
 #, kde-format
 msgid "Invalid server response payload, response item missing PROPSTAT element"
 msgstr "无效的服务器响应载荷，响应项目缺少 PROPSTAT 元素"

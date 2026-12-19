@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdav\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-21 00:47+0000\n"
+"POT-Creation-Date: 2026-12-18 12:09+0000\n"
 "PO-Revision-Date: 2026-11-03 19:49+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -180,12 +180,12 @@ msgstr "請求出錯。不支援請求的 MIME 類型。"
 msgid "The server returned a malformed response payload."
 msgstr "伺服器回傳格式不正確的回應負載。"
 
-#: common/davitemssyncjob.cpp:211
+#: common/davitemssyncjob.cpp:213
 #, kde-format
 msgid "Invalid server response payload, response item missing HREF element"
 msgstr "無效的伺服器回應負載，回應項目缺乏 HREF 元素"
 
-#: common/davitemssyncjob.cpp:235
+#: common/davitemssyncjob.cpp:237
 #, kde-format
 msgid "Invalid server response payload, response item missing PROPSTAT element"
 msgstr "無效的伺服器回應負載，回應項目缺乏 PROPSTAT 元素"
