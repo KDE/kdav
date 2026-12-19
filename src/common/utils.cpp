@@ -141,13 +141,14 @@ QUrl Utils::urlFromHref(const QUrl &baseUrl, const QString &href)
     return QUrl::fromUserInput(href);
 }
 
-bool Utils::isInSameFolder(const QUrl &url1, const QUrl &url2)
+bool Utils::isInSameCollection(const QUrl &url1, const QUrl &url2)
 {
     // Compare decoded paths, the server may percent-encode differently (e.g. "%40" for "@")
-    const auto folderPath = [](const QUrl &url) {
+    const auto collectionPath = [](const QUrl &url) {
         return url.adjusted(QUrl::RemoveFilename).path(QUrl::FullyDecoded);
     };
-    return url1.matches(url2, QUrl::RemovePath | QUrl::RemoveUserInfo | QUrl::RemoveQuery | QUrl::RemoveFragment) && folderPath(url1) == folderPath(url2);
+    return url1.matches(url2, QUrl::RemovePath | QUrl::RemoveUserInfo | QUrl::RemoveQuery | QUrl::RemoveFragment)
+        && collectionPath(url1) == collectionPath(url2);
 }
 
 QUrl Utils::locationUrl(const QNetworkReply *reply)
@@ -167,7 +168,7 @@ QUrl Utils::locationUrl(const QNetworkReply *reply)
 
     // The server may percent-encode the Location differently from its hrefs ("%40" vs "@").
     // Keep the encoding of the request URL, which callers built from those hrefs.
-    if (!isInSameFolder(resolved, requestUrl)) {
+    if (!isInSameCollection(resolved, requestUrl)) {
         return resolved;
     }
     if (resolved.fileName(QUrl::FullyDecoded) == requestUrl.fileName(QUrl::FullyDecoded)) {

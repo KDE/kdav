@@ -126,7 +126,7 @@ void DavItemCreateJobPrivate::davJobFinished(QNetworkReply *reply)
     }
 
     // A server not living at the root can get its Location wrong
-    if (!Utils::isInSameFolder(url, reply->url())) {
+    if (!Utils::isInSameCollection(url, reply->url())) {
         qCWarning(KDAV_LOG) << "Item" << reply->url().toDisplayString(QUrl::RemoveUserInfo) << "was stored outside its collection, as"
                             << url.toDisplayString(QUrl::RemoveUserInfo);
     }
