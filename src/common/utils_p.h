@@ -66,8 +66,17 @@ namespace Utils
 
 /*!
  * \internal
+ * Returns true if @p url1 and @p url2 are on the same server and in the same collection,
+ * even if their paths are percent-encoded differently.
+ */
+[[nodiscard]] bool isInSameCollection(const QUrl &url1, const QUrl &url2);
+
+/*!
+ * \internal
  * Returns the URL given by the Location header of @p reply, resolved against the request URL,
  * or the request URL if there is no Location header.
+ * When the Location is in the same collection as the request URL, the result keeps the encoding of the request URL's collection;
+ * the file name comes from the Location.
  */
 [[nodiscard]] QUrl locationUrl(const QNetworkReply *reply);
 }

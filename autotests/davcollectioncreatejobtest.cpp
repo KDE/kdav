@@ -186,6 +186,30 @@ void DavCollectionCreateJobTest::createCollectionWithLocation()
     QCOMPARE(job->collectionUrl(), expectedUrl);
 }
 
+void DavCollectionCreateJobTest::createCollectionWithDifferentEncoding()
+{
+    // The request has "@" and the Location "%40": the collection URL keeps the encoding of the request
+    FakeServer fakeServer;
+    fakeServer.startAndWait();
+    QUrl url(u"http://localhost/carddav/user@example.com/new-addressbook/"_s);
+    url.setPort(fakeServer.port());
+    KDAV::DavCollection collection(KDAV::DavUrl(url, KDAV::CardDav), u"My Address Book"_s, KDAV::DavCollection::Contacts);
+
+    auto job = new KDAV::DavCollectionCreateJob(collection);
+
+    fakeServer.addScenario({
+        "C: MKCOL /carddav/user@example.com/new-addressbook/ HTTP/1.1",
+        "S: HTTP/1.0 201 Created",
+        "S: Location: /carddav/user%40example.com/new-addressbook/",
+        "X",
+    });
+    job->exec();
+
+    QVERIFY(fakeServer.isAllScenarioDone());
+    QCOMPARE(job->error(), 0);
+    QCOMPARE(job->collectionUrl().toDisplayString(QUrl::RemoveScheme | QUrl::RemoveAuthority), u"/carddav/user@example.com/new-addressbook/"_s);
+}
+
 void DavCollectionCreateJobTest::createCollectionError()
 {
     FakeServer fakeServer;

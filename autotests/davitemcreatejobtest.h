@@ -12,5 +12,6 @@ class DavItemCreateJobTest : public QObject
 private Q_SLOTS:
     void createItem_data();
     void createItem();
+    void createItemWithDifferentEncoding_data();
     void createItemWithDifferentEncoding();
 };
