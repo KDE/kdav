@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kdav package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdav\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 12:09+0000\n"
-"PO-Revision-Date: 2025-02-12 16:42+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -72,17 +73,13 @@ msgstr ""
 "%1 (%2)."
 
 #: common/daverror.cpp:99
-#, fuzzy, kde-format
-#| msgid ""
-#| "There was a problem with the request. The collection has not been deleted "
-#| "from the server.\n"
-#| "%1 (%2)."
+#, kde-format
 msgid ""
 "There was a problem with the request. The collection has not been created on "
 "the server.\n"
 "%1 (%2)."
 msgstr ""
-"Radās problēma pieprasījumā. Kolekcija nav dzēsta no servera.\n"
+"Radās problēma ar pieprasījumu. Kolekcija serverī netika izveidota.\n"
 "%1 (%2)."
 
 #: common/daverror.cpp:102
@@ -118,7 +115,7 @@ msgstr "Nav īpašību, ko izmainīt vai noņemt"
 #: common/daverror.cpp:121
 #, kde-format
 msgid "There was an error when modifying the properties"
-msgstr "Gadījās kļūda, rediģējot īpašības"
+msgstr "Radās kļūda, mainot īpašības"
 
 #: common/daverror.cpp:123
 #, kde-format
@@ -167,16 +164,12 @@ msgid "There was a problem with the request."
 msgstr "Radās problēma ar pieprasījumu."
 
 #: common/daverror.cpp:139
-#, fuzzy, kde-format
-#| msgid ""
-#| "There was a problem with the request. The item was not modified on the "
-#| "server.\n"
-#| "%1 (%2)."
+#, kde-format
 msgid ""
 "There was a problem with the request. The item was not moved.\n"
 "%1 (%2)."
 msgstr ""
-"Radās problēma ar pieprasījumu. Serverī esošais vienums netika izmainīts.\n"
+"Radās problēma ar pieprasījumu. Vienums netika pārvietots.\n"
 "%1 (%2)."
 
 #: common/daverror.cpp:142
@@ -187,23 +180,18 @@ msgid ""
 msgstr "Radās problēma ar pieprasījumu. Pieprasītie MIME tipi nav atbalstīti."
 
 #: common/daverror.cpp:145
-#, fuzzy, kde-format
-#| msgid ""
-#| "\n"
-#| "The server returned more information:\n"
-#| "%1"
+#, kde-format
 msgid "The server returned a malformed response payload."
-msgstr ""
-"\n"
-"Serveris atgrieza vairāk informācijas:\n"
-"%1"
+msgstr "Serveris atgrieza nepareizi formatētu atbildes saturu."
 
 #: common/davitemssyncjob.cpp:213
 #, kde-format
 msgid "Invalid server response payload, response item missing HREF element"
 msgstr ""
+"Nederīgs servera atbildes saturs: atbildes vienumā trūkst HREF elementa"
 
 #: common/davitemssyncjob.cpp:237
 #, kde-format
 msgid "Invalid server response payload, response item missing PROPSTAT element"
 msgstr ""
+"Nederīgs servera atbildes saturs: atbildes vienumā trūkst PROPSTAT elementa"
