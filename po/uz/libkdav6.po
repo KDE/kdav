@@ -56,7 +56,7 @@ msgid ""
 "The server encountered an error that prevented it from completing your "
 "request: %1 (%2)"
 msgstr ""
-"Server sörovingizni yakunlaşga tösginlik qilgan xatolikka duç keldi: %1 (%2)"
+"Server sörovingizni yakunlaşga tösqinlik qilgan xatolikka duç keldi: %1 (%2)"
 
 #: common/daverror.cpp:96
 #, kde-format
